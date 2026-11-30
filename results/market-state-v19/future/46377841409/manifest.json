@@ -1,0 +1,42 @@
+{
+  "study_id": "market-state-v19",
+  "source_sha": "919b27e4102379e777793863ebda6123446dcb76",
+  "trigger_sha": "919b27e4102379e777793863ebda6123446dcb76",
+  "files": [
+    {
+      "path": "attestation-verification.json",
+      "bytes": 16898,
+      "sha256": "5489ff4205f76d662f569fbbafffdbfe142b59ca5f223ca8c93e8f01ee4d4951"
+    },
+    {
+      "path": "attestation.bundle.json",
+      "bytes": 11204,
+      "sha256": "2a6ef9b93040507baa59876c25270df710b2d5e57e8a20c421a686c49921c8dd"
+    },
+    {
+      "path": "commitment-manifest.json",
+      "bytes": 366,
+      "sha256": "c9081d859a070e6db1d587d8b1b9b134d1456a0c80df273f43bc3ef6a6152ed2"
+    },
+    {
+      "path": "github-publication-receipt.json",
+      "bytes": 717,
+      "sha256": "1d50225b589900a48930b34fbd2083d384c8aef1949961a79c18e74dff52dbe9"
+    },
+    {
+      "path": "index.json",
+      "bytes": 888,
+      "sha256": "f9a21bc66a07452472e4c4895b8d05906b3f58dccbcbec31c13dc58a3a9f9423"
+    },
+    {
+      "path": "model-readiness.json",
+      "bytes": 1284,
+      "sha256": "3ba4972f295c14c3807d9b993fde8c42403501643f612ff40e17a8fe2a1bc988"
+    },
+    {
+      "path": "registration-format-upgrade.json",
+      "bytes": 343,
+      "sha256": "2b2aaed5e03996d2f1b6514021ac4d4066717584e0795b164a23a883cd9ef508"
+    }
+  ]
+}
