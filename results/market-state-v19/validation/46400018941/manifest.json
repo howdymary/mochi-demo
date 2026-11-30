@@ -1,0 +1,27 @@
+{
+  "study_id": "market-state-v19",
+  "source_sha": "ffbce73952018d30bc8b1afe087ce78ce834c5e1",
+  "trigger_sha": "ffbce73952018d30bc8b1afe087ce78ce834c5e1",
+  "files": [
+    {
+      "path": "desktop.png",
+      "bytes": 400590,
+      "sha256": "bb551445a2d3b6e2d8b0fdcb486a40b9a76817adc6b6838edb561443956b4297"
+    },
+    {
+      "path": "mobile.png",
+      "bytes": 345964,
+      "sha256": "85674dc8bb1f689fbe3fb645bb0947b9418f265af17bdcefbaf3c70254685889"
+    },
+    {
+      "path": "script.js",
+      "bytes": 18967,
+      "sha256": "c2e67ce7c789e44c16541a510b338daed7a9d6086c2f720ec6a659957fc3b0cd"
+    },
+    {
+      "path": "validation-failure.json",
+      "bytes": 96,
+      "sha256": "9a21992ad473c24e3f7a32c3dea43c0446357cb296fcb9e7e2d14b978be5652c"
+    }
+  ]
+}
