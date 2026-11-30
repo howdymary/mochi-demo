@@ -1,0 +1,1497 @@
+{
+  "schema_version": 4,
+  "study_id": "market-context-v4",
+  "run_id": "4b5d08748e084ae89fe63cbfe299a723",
+  "source_sha": "4f084d969a1580de548e940303f6a0e407ccdcec",
+  "available_at": "2026-11-30T08:44:07.037120+00:00",
+  "classification": "Current source-grounded research planning; supplementary prospective context, no historical benchmark features",
+  "sources": [
+    {
+      "id": "nvidia-supply-20261021",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Supply-Chain-Partners-Expand-Capacity-to-Accelerate-AI-Infrastructure-Buildout/",
+      "published_date": "2026-10-21",
+      "kind": "vendor_capacity_plan",
+      "topic": "supply_pipeline",
+      "summary": "NVIDIA describes supplier expansion across substrates, packaging, testing and optics, with additions scheduled into 2027\u20132028. These are plans rather than verified rentable GPU capacity.",
+      "caveat": "Do not convert announced manufacturing capacity into available GPU-hours or an automatic rental-price decline.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261120+00:00",
+      "available_at": "2026-11-30T08:44:07.261122+00:00",
+      "content_sha256": "f3009f84c68b8fea9e979a794f878c1e9f229db6f4a169b8e0f54e30776f2fe9",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "aws-capacity-20260826",
+      "url": "https://press.aboutamazon.com/aws/2026/8/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+      "published_date": "2026-08-26",
+      "kind": "provider_capacity_plan",
+      "topic": "supply_pipeline",
+      "summary": "AWS and NVIDIA describe additional deployments across 2027\u20132028 and broader infrastructure collaboration. Delivery timing, location and realized utilization remain separate questions.",
+      "caveat": "A deployment announcement is not a transaction, current quote or capacity guarantee.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261187+00:00",
+      "available_at": "2026-11-30T08:44:07.261189+00:00",
+      "content_sha256": "5be12caaf3488e4ad9cde36fe1d64d77a42036eaa2bd6a882e8ef584b61a04b7",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "aws-regions-20260828",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-ec2-p6-b300-instances-available-additional-regions/",
+      "published_date": "2026-08-28",
+      "kind": "provider_availability_announcement",
+      "topic": "configuration_substitution",
+      "summary": "AWS announces P6-B300 availability in additional regions and describes its multi-GPU memory and networking configuration. It can motivate a substitution or regional-coverage hypothesis.",
+      "caveat": "An eight-GPU B300 instance cannot be equated with a per-GPU H100/A100 contract without verifying units and configuration.",
+      "horizon": "1\u201312 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261238+00:00",
+      "available_at": "2026-11-30T08:44:07.261240+00:00",
+      "content_sha256": "089ac1e2cfe746c197231062bdda6758623ac732490609d04f099ff47fb4476e",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "lbl-queues-2026",
+      "url": "https://emp.lbl.gov/queues",
+      "published_date": null,
+      "published_period": "2026-06",
+      "kind": "national_lab_dataset_description",
+      "topic": "power_constraints",
+      "summary": "Berkeley Lab documents generation and storage projects seeking grid interconnection and emphasizes withdrawals and long development timelines.",
+      "caveat": "Generation/storage queues are not data-center load queues or direct measures of GPU availability.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261254+00:00",
+      "available_at": "2026-11-30T08:44:07.261256+00:00",
+      "content_sha256": "39a4d464e0810f721b591437bb08482356c61f2c1f9a4b2b553608b5bd3091bd",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "lbl-energy-20260618",
+      "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "published_date": "2026-06-18",
+      "kind": "research_scenario_report",
+      "topic": "power_constraints",
+      "summary": "The Berkeley Lab update models data-center electricity consumption under alternative equipment, utilization and deployment assumptions. It supplies scenarios and measurement distinctions for long-run research.",
+      "caveat": "Annual energy consumption, peak power and interconnection requests are different quantities; these scenarios are not rental forecasts.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261281+00:00",
+      "available_at": "2026-11-30T08:44:07.261283+00:00",
+      "content_sha256": "b9c4c2cecf6f11ed8b29749cacd9ca4edc398a15f8cc6057be1c615e68fa8037",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "nvidia-rubin-20260105",
+      "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+      "published_date": "2026-01-05",
+      "kind": "vendor_hardware_announcement",
+      "topic": "hardware_efficiency",
+      "summary": "NVIDIA describes Rubin architecture and workload-specific efficiency claims. Those claims motivate checks on hardware substitution and workload economics.",
+      "caveat": "Vendor performance and cost-per-token claims do not establish GPU-hour rental prices.",
+      "horizon": "6\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-11-30T08:44:07.261328+00:00",
+      "available_at": "2026-11-30T08:44:07.261330+00:00",
+      "content_sha256": "cbd34f8e75d5380aacebda6f851f00562f8972cb49f84899c42c786057a1f3dd",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    }
+  ],
+  "discovery": [
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-additional-regions/",
+      "title": "Amazon EC2 G7 instances now available in additional regions - AWS",
+      "published_at": "2026-11-10T00:00:00.000Z",
+      "retrieved_at": "2026-11-30T08:44:08.537443+00:00",
+      "content_sha256": "0217d109099259782bdbf503fda35cdba33d814801da73800e5269f2de8fed8f",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 | NVIDIA Newsroom",
+      "published_at": "2026-11-17T00:00:00.000Z",
+      "retrieved_at": "2026-11-30T08:44:08.537479+00:00",
+      "content_sha256": "3cd91bc967e56da010b1b4a4c955ea27108202497e493a3f50fd4c8d7ac71140",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-metal-size/",
+      "title": "Announcing metal size for Amazon EC2 G7 instances - AWS",
+      "published_at": "2026-11-23T16:00:00.000Z",
+      "retrieved_at": "2026-11-30T08:44:08.537496+00:00",
+      "content_sha256": "678f4201741199d61c85802a88ca3e8dd437075594afe9a988d76baada7fdfe5",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion",
+      "title": "NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion | NVIDIA Newsroom",
+      "published_at": "2026-11-08T00:00:00.000Z",
+      "retrieved_at": "2026-11-30T08:44:08.537510+00:00",
+      "content_sha256": "ecf5f86c30659f087437b9bc210a9e78b6bc047b86e36dabdb37ae0da49ba127",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout | NVIDIA Newsroom",
+      "published_at": "2026-11-17T00:00:00.000Z",
+      "retrieved_at": "2026-11-30T08:44:08.537521+00:00",
+      "content_sha256": "6876339aa6d1141025f33f4c1e026b13009c610afb0527fedc91200620e1a11b",
+      "status": "discovered_metadata; quantitative claims require verification"
+    }
+  ],
+  "memory_records": [
+    {
+      "record_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0",
+      "author": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-researcher",
+      "role": "researcher",
+      "content_sha256": "387bc480dc291f72e1743e26696c3b29bb13020fe3b285481106caedfb7c8ae6",
+      "created_at": "2026-11-30T08:44:09.421087+00:00",
+      "ingestion_id": "ccaa84f1-7bfb-4a80-98e9-9ce6b2f1d7e8"
+    },
+    {
+      "record_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-1",
+      "author": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-scientist",
+      "role": "scientist",
+      "content_sha256": "b633fe1559f49533d4283ffcbfe93e9a26d6dc25af3008047839a177e2694a7e",
+      "created_at": "2026-11-30T08:45:59.914643+00:00",
+      "ingestion_id": "a63cbc26-539d-430f-ae19-bcfd62b37f79"
+    },
+    {
+      "record_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-2",
+      "author": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-skeptic",
+      "role": "skeptic",
+      "content_sha256": "54d1dded19041b3cdaad7377e7d49d927cf16e628a01711614e4f248de2822d9",
+      "created_at": "2026-11-30T08:47:40.434213+00:00",
+      "ingestion_id": "a22ddad6-34c7-4d7f-8078-bd7210227fba"
+    },
+    {
+      "record_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-3",
+      "author": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-scientist",
+      "role": "scientist",
+      "content_sha256": "a6c10e262596bb96275e440f6f435b236f08afe1e85c4f3facd7761e0b5ffdda",
+      "created_at": "2026-11-30T08:49:22.027273+00:00",
+      "ingestion_id": "60810cf7-6e90-4b9d-bf32-298fafa4fb14"
+    }
+  ],
+  "memory_reads": [
+    {
+      "reader": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-scientist",
+      "required_source_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0",
+      "actual_cross_role_use": false,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-2",
+        "boundforge-43670827227-proposer-precision-plan-3",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43670827227-proposer-precision-plan-5",
+        "boundforge-43671271112-proposer-precision-plan-0",
+        "boundforge-43671271112-proposer-precision-plan-1",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671271112-proposer-precision-plan-3",
+        "boundforge-43671444344-proposer-precision-plan-0",
+        "boundforge-43671444344-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-0",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-3",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835"
+      ],
+      "canonical_fallback": true
+    },
+    {
+      "reader": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-skeptic",
+      "required_source_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-1",
+      "actual_cross_role_use": false,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43670827227-proposer-precision-plan-5",
+        "boundforge-43671271112-proposer-precision-plan-0",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-0",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-3",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0"
+      ],
+      "canonical_fallback": true
+    },
+    {
+      "reader": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-scientist",
+      "required_source_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-2",
+      "actual_cross_role_use": false,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-0",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-3",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0"
+      ],
+      "canonical_fallback": true
+    },
+    {
+      "reader": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-researcher",
+      "required_source_id": "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-3",
+      "actual_cross_role_use": false,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-0",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-3",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0"
+      ],
+      "canonical_fallback": true
+    }
+  ],
+  "service_calls": [
+    {
+      "service": "exa",
+      "kind": "contents",
+      "request_id": "ea331c5fcb557b9ad7b209df62ce42a6",
+      "cost_dollars": {
+        "total": 0.006,
+        "contents": {
+          "text": 0.006
+        }
+      },
+      "at": "2026-11-30T08:44:07.261088+00:00"
+    },
+    {
+      "service": "exa",
+      "kind": "search",
+      "request_id": "f54f14b24c93ddc471f55fb6bc1c840d",
+      "query": "Official GPU cloud infrastructure capacity announcements, new regions and GPU supply constraints; explain delivery timing, configuration and availability, excluding rental price history",
+      "cost_dollars": {
+        "total": 0.007,
+        "search": {
+          "neural": 0.007
+        }
+      },
+      "at": "2026-11-30T08:44:08.537419+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "PUT",
+      "status_code": 201,
+      "at": "2026-11-30T08:44:09.420916+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-11-30T08:44:10.475123+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:10.589817+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:12.669498+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:14.728493+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:16.796843+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:18.856736+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:20.928923+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:22.998533+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:25.086633+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:27.150338+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:29.202762+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:31.283829+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:33.352788+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:35.419667+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:37.486309+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:39.620592+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:41.681476+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:43.770316+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:45.831820+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:47.894222+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:49.952239+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:52.005246+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:54.061060+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:56.132787+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:44:58.183385+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:00.291559+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:02.693009+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:04.812595+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:06.879625+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:08.951322+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:11.063035+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:13.134250+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:15.194403+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:17.257004+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:19.437991+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:21.492133+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:23.584299+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:25.634864+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:27.693104+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:29.752789+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:31.800856+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:35.955180+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:38.993004+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:42.600417+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:46.501627+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:45:49.797338+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-11-30T08:46:00.476087+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:00.544417+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:02.813206+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:04.881261+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:06.935428+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:08.986609+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:11.058534+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:13.189733+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:15.248344+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:17.316685+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:19.385412+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:21.446994+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:23.517800+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:25.581627+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:27.650816+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:29.719318+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:31.781520+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:33.876446+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:35.974847+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:38.054020+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:40.172821+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:42.250270+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:44.354076+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:46.408750+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:48.472625+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:50.533932+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:52.602084+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:54.655482+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:56.718234+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:46:58.782462+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:00.847715+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:03.007556+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:05.071834+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:07.180305+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:09.248804+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:11.324958+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:13.377443+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:15.433116+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:17.558184+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:19.777827+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:21.849739+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:25.205295+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:28.457573+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:31.980212+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:35.191845+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:38.431515+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-11-30T08:47:40.713139+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:40.784764+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:42.842161+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:44.913981+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:46.968339+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:49.043110+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:51.137600+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:53.201142+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:55.260122+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:57.327536+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:47:59.411496+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:01.507409+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:03.659513+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:05.750447+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:07.817421+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:09.906394+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:11.969786+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:14.057684+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:16.179698+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:18.254854+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:20.326099+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:22.391548+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:24.488806+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:26.554977+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:28.630214+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:30.722620+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:32.811212+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:34.869656+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:36.944677+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:39.086282+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:41.147472+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:43.218533+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:45.276518+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:47.366257+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:49.431408+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:51.501089+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:53.556989+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:55.618024+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:57.737273+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:48:59.782918+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:02.214342+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:05.208985+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:08.249807+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:11.295296+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:14.350487+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:17.505583+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-11-30T08:49:22.418162+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:22.486821+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:24.569973+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:26.641545+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:28.746791+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:30.828044+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:32.928576+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:34.992505+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:37.077225+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:39.126812+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:41.190365+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:43.263279+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:45.343607+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:47.546078+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:49.626633+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:51.689995+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:53.747653+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:55.810342+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:57.874120+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:49:59.983686+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:02.243923+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:04.328750+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:06.391759+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:08.461559+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:10.515334+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:12.601807+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:14.673145+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:16.730378+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:18.784325+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:20.867605+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:22.943607+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:25.015375+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:27.089692+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:29.160837+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:31.372956+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:33.443972+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:35.511848+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:37.588033+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:39.683114+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:41.744544+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:43.807857+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:47.347126+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:50.634270+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:53.603765+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:50:56.832561+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-11-30T08:51:00.005546+00:00"
+    }
+  ],
+  "plans": [
+    {
+      "selected_question": "audit_configuration_substitution",
+      "distribution": {
+        "collect_new_price_vintage": 0.06472192704677582,
+        "audit_configuration_substitution": 0.8934586048126221,
+        "test_supply_announcement_lags": 0.030572472140192986,
+        "audit_power_constraint_exposure": 0.011246983893215656
+      },
+      "used_memory_records": [
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0"
+      ],
+      "source_ids": [
+        "nvidia-supply-20261021",
+        "aws-capacity-20260826",
+        "aws-regions-20260828",
+        "lbl-queues-2026",
+        "lbl-energy-20260618",
+        "nvidia-rubin-20260105"
+      ],
+      "created_at": "2026-11-30T08:45:59.914559+00:00",
+      "numerical_execution_status": "pending_registered_data_and_test"
+    },
+    {
+      "selected_question": "audit_configuration_substitution",
+      "distribution": {
+        "collect_new_price_vintage": 0.07681109011173248,
+        "audit_configuration_substitution": 0.7287633419036865,
+        "test_supply_announcement_lags": 0.12664008140563965,
+        "audit_power_constraint_exposure": 0.06778555363416672
+      },
+      "used_memory_records": [
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-0",
+        "cf-market-v4-4b5d08748e084ae89fe63cbfe299a723-2"
+      ],
+      "source_ids": [
+        "nvidia-supply-20261021",
+        "aws-capacity-20260826",
+        "aws-regions-20260828",
+        "lbl-queues-2026",
+        "lbl-energy-20260618",
+        "nvidia-rubin-20260105"
+      ],
+      "created_at": "2026-11-30T08:49:22.027203+00:00",
+      "numerical_execution_status": "pending_registered_data_and_test"
+    }
+  ],
+  "historical_benchmark_inputs_changed": false,
+  "forecast_accuracy_result": null,
+  "actual_cross_role_reads": 0,
+  "status": "completed_source_grounded_planning",
+  "completed_at": "2026-11-30T08:51:02.008517+00:00",
+  "runtime_seconds": 414.971450543,
+  "actual_tinker_decisions": 2,
+  "decision_changed": false,
+  "cost_usd": null,
+  "limitations": [
+    "Current retrieved sources are unavailable to old historical forecast origins",
+    "Vendor plans and performance claims are attributed, not verified realized capacity",
+    "Changed planning choices do not establish improved forecasting accuracy",
+    "This uses starting model weights for a separate planning task, not evidence of trained selector transfer"
+  ]
+}
