@@ -1,0 +1,12 @@
+{
+  "study_id": "ce-continuation-v21-prospective",
+  "kind": "readiness_no_forecasts",
+  "execution_source_sha": "b965d41f87c421384a8a04d7afaef823a4d0a7f1",
+  "workflow_trigger_sha": "b965d41f87c421384a8a04d7afaef823a4d0a7f1",
+  "files": [
+    {
+      "name": "index.json",
+      "sha256": "389638e6c26db9c2d59ebb4275e21445a7f6e20d0b7df2a8a13652bc84c9e68f"
+    }
+  ]
+}
