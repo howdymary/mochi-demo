@@ -1,0 +1,29 @@
+{
+  "status": "retrieved",
+  "artifact": {
+    "id": 16040391337,
+    "node_id": "MDg6QXJ0aWZhY3QxNjA0MDM5MTMzNw==",
+    "name": "ce-continuation-v21-future-47775064487",
+    "size_in_bytes": 17469,
+    "url": "https://api.github.com/repos/howdymary/mochi-demo/actions/artifacts/16040391337",
+    "archive_download_url": "https://api.github.com/repos/howdymary/mochi-demo/actions/artifacts/16040391337/zip",
+    "expired": false,
+    "digest": "sha256:68b0f57310f0ad75f623899cecc63bf26827473ba1336a9755c650a53889b9fe",
+    "created_at": "2026-12-07T07:51:22Z",
+    "updated_at": "2026-12-07T07:51:22Z",
+    "expires_at": "2027-03-07T07:50:05Z",
+    "workflow_run": {
+      "id": 47775064487,
+      "repository_id": 1458090735,
+      "head_repository_id": 1458090735,
+      "head_branch": "compute-observatory",
+      "head_sha": "add95036b0ac7a9ddf4286812dd8aff4d5ee39c5"
+    }
+  },
+  "attempts": [
+    {
+      "returncode": 0,
+      "message": ""
+    }
+  ]
+}
