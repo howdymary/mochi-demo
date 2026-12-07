@@ -1,0 +1,559 @@
+{
+  "schema_version": 4,
+  "study_id": "market-context-v4",
+  "run_id": "405022a1265f458994b413e1c27a6d34",
+  "source_sha": "3d50588c032ca5d5b1d6fc2797cce51355e3bcf6",
+  "available_at": "2026-12-07T08:36:29.646012+00:00",
+  "classification": "Current source-grounded research planning; supplementary prospective context, no historical benchmark features",
+  "sources": [
+    {
+      "id": "nvidia-supply-20261021",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Supply-Chain-Partners-Expand-Capacity-to-Accelerate-AI-Infrastructure-Buildout/",
+      "published_date": "2026-10-21",
+      "kind": "vendor_capacity_plan",
+      "topic": "supply_pipeline",
+      "summary": "NVIDIA describes supplier expansion across substrates, packaging, testing and optics, with additions scheduled into 2027\u20132028. These are plans rather than verified rentable GPU capacity.",
+      "caveat": "Do not convert announced manufacturing capacity into available GPU-hours or an automatic rental-price decline.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789087+00:00",
+      "available_at": "2026-12-07T08:36:29.789090+00:00",
+      "content_sha256": "f3009f84c68b8fea9e979a794f878c1e9f229db6f4a169b8e0f54e30776f2fe9",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "aws-capacity-20260826",
+      "url": "https://press.aboutamazon.com/aws/2026/8/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+      "published_date": "2026-08-26",
+      "kind": "provider_capacity_plan",
+      "topic": "supply_pipeline",
+      "summary": "AWS and NVIDIA describe additional deployments across 2027\u20132028 and broader infrastructure collaboration. Delivery timing, location and realized utilization remain separate questions.",
+      "caveat": "A deployment announcement is not a transaction, current quote or capacity guarantee.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789148+00:00",
+      "available_at": "2026-12-07T08:36:29.789151+00:00",
+      "content_sha256": "5be12caaf3488e4ad9cde36fe1d64d77a42036eaa2bd6a882e8ef584b61a04b7",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "aws-regions-20260828",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-ec2-p6-b300-instances-available-additional-regions/",
+      "published_date": "2026-08-28",
+      "kind": "provider_availability_announcement",
+      "topic": "configuration_substitution",
+      "summary": "AWS announces P6-B300 availability in additional regions and describes its multi-GPU memory and networking configuration. It can motivate a substitution or regional-coverage hypothesis.",
+      "caveat": "An eight-GPU B300 instance cannot be equated with a per-GPU H100/A100 contract without verifying units and configuration.",
+      "horizon": "1\u201312 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789203+00:00",
+      "available_at": "2026-12-07T08:36:29.789206+00:00",
+      "content_sha256": "089ac1e2cfe746c197231062bdda6758623ac732490609d04f099ff47fb4476e",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "lbl-queues-2026",
+      "url": "https://emp.lbl.gov/queues",
+      "published_date": null,
+      "published_period": "2026-06",
+      "kind": "national_lab_dataset_description",
+      "topic": "power_constraints",
+      "summary": "Berkeley Lab documents generation and storage projects seeking grid interconnection and emphasizes withdrawals and long development timelines.",
+      "caveat": "Generation/storage queues are not data-center load queues or direct measures of GPU availability.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789221+00:00",
+      "available_at": "2026-12-07T08:36:29.789224+00:00",
+      "content_sha256": "e743723c07c7a6f7e0d5cc654e1cc4d0dfff3ada5aafcd6487dedd6a5d555fb8",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "lbl-energy-20260618",
+      "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "published_date": "2026-06-18",
+      "kind": "research_scenario_report",
+      "topic": "power_constraints",
+      "summary": "The Berkeley Lab update models data-center electricity consumption under alternative equipment, utilization and deployment assumptions. It supplies scenarios and measurement distinctions for long-run research.",
+      "caveat": "Annual energy consumption, peak power and interconnection requests are different quantities; these scenarios are not rental forecasts.",
+      "horizon": "12\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789250+00:00",
+      "available_at": "2026-12-07T08:36:29.789252+00:00",
+      "content_sha256": "b9c4c2cecf6f11ed8b29749cacd9ca4edc398a15f8cc6057be1c615e68fa8037",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    },
+    {
+      "id": "nvidia-rubin-20260105",
+      "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+      "published_date": "2026-01-05",
+      "kind": "vendor_hardware_announcement",
+      "topic": "hardware_efficiency",
+      "summary": "NVIDIA describes Rubin architecture and workload-specific efficiency claims. Those claims motivate checks on hardware substitution and workload economics.",
+      "caveat": "Vendor performance and cost-per-token claims do not establish GPU-hour rental prices.",
+      "horizon": "6\u201336 months",
+      "status": "retrieved_primary_source",
+      "retrieved_at": "2026-12-07T08:36:29.789303+00:00",
+      "available_at": "2026-12-07T08:36:29.789305+00:00",
+      "content_sha256": "cbd34f8e75d5380aacebda6f851f00562f8972cb49f84899c42c786057a1f3dd",
+      "publication_scope": "Metadata, links and authored summary only; raw content private",
+      "historical_availability_established": false
+    }
+  ],
+  "discovery": [
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available - AWS",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "retrieved_at": "2026-12-07T08:36:33.553548+00:00",
+      "content_sha256": "1e2ff1201dd875ec04825a9ba85f743eb4ced590fe06fdecad4d4f7672f02db2",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-additional-regions/",
+      "title": "Amazon EC2 G7 instances now available in additional regions - AWS",
+      "published_at": "2026-11-10T00:00:00.000Z",
+      "retrieved_at": "2026-12-07T08:36:33.553587+00:00",
+      "content_sha256": "42959b30d29ade09aa6ef019adc724ec5e1c04b594082ff9b25604e666fb41f8",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "title": "NVIDIA and Partners Power Israel\u2019s AI Infrastructure Buildout | NVIDIA Newsroom",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "retrieved_at": "2026-12-07T08:36:33.553605+00:00",
+      "content_sha256": "0cf70e401cdcaf98c8d1e030dad78ab27be1cc51761966fd43685b0f162b47cd",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 | NVIDIA Newsroom",
+      "published_at": "2026-11-17T00:00:00.000Z",
+      "retrieved_at": "2026-12-07T08:36:33.553630+00:00",
+      "content_sha256": "9d0fd49c647783eda8dbcc3f650c34d391fb1bfccd12ae1cb9ae0b7ece5c7db3",
+      "status": "discovered_metadata; quantitative claims require verification"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-metal-size/",
+      "title": "Announcing metal size for Amazon EC2 G7 instances - AWS",
+      "published_at": "2026-11-23T00:00:00.000Z",
+      "retrieved_at": "2026-12-07T08:36:33.553647+00:00",
+      "content_sha256": "3dde775e97450bd7ee589e33d30869055591ad1f9c970512b154b8338daeb8f3",
+      "status": "discovered_metadata; quantitative claims require verification"
+    }
+  ],
+  "memory_records": [
+    {
+      "record_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+      "author": "cf-market-v4-405022a1265f458994b413e1c27a6d34-researcher",
+      "role": "researcher",
+      "content_sha256": "fc31c467ed31d6a5e34b3e0c2d0c12bf7ecf3427cc4a574e6c89d5835ad6ef63",
+      "created_at": "2026-12-07T08:36:34.067806+00:00",
+      "ingestion_id": "89a8d32c-f4fe-4e98-acad-6952b0428440",
+      "ingestion_completed": true
+    },
+    {
+      "record_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-1",
+      "author": "cf-market-v4-405022a1265f458994b413e1c27a6d34-scientist",
+      "role": "scientist",
+      "content_sha256": "6f203f8b0dd369d758ed03500176ab42805d931346fb917b64f7b0321ba94186",
+      "created_at": "2026-12-07T08:36:47.936698+00:00",
+      "ingestion_id": "f36c2072-22c0-4c18-9c39-eb0259c7a8e5",
+      "ingestion_completed": true
+    },
+    {
+      "record_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-2",
+      "author": "cf-market-v4-405022a1265f458994b413e1c27a6d34-skeptic",
+      "role": "skeptic",
+      "content_sha256": "a4b07376f007055ebea64b2b2abac0455ad66a8eb81b9d1780b48272010fb15e",
+      "created_at": "2026-12-07T08:36:58.863029+00:00",
+      "ingestion_id": "6bd3364a-2e82-48c1-a7ef-f7fb6943b507",
+      "ingestion_completed": true
+    },
+    {
+      "record_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-3",
+      "author": "cf-market-v4-405022a1265f458994b413e1c27a6d34-scientist",
+      "role": "scientist",
+      "content_sha256": "3cc999f7be0cf6df9661e937954f0815526cc62547771b981c2eecb7b6ed5841",
+      "created_at": "2026-12-07T08:37:14.161911+00:00",
+      "ingestion_id": "d2f071cc-286d-4212-b8f6-7efdf3bac24c",
+      "ingestion_completed": true
+    }
+  ],
+  "memory_reads": [
+    {
+      "reader": "cf-market-v4-405022a1265f458994b413e1c27a6d34-scientist",
+      "required_source_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+      "actual_cross_role_use": true,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-2",
+        "boundforge-43670827227-proposer-precision-plan-3",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43670827227-proposer-precision-plan-5",
+        "boundforge-43671271112-proposer-precision-plan-0",
+        "boundforge-43671271112-proposer-precision-plan-1",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671271112-proposer-precision-plan-3",
+        "boundforge-43671444344-proposer-precision-plan-0",
+        "boundforge-43671444344-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0"
+      ],
+      "canonical_fallback": false
+    },
+    {
+      "reader": "cf-market-v4-405022a1265f458994b413e1c27a6d34-skeptic",
+      "required_source_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-1",
+      "actual_cross_role_use": true,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43670827227-proposer-precision-plan-4",
+        "boundforge-43670827227-proposer-precision-plan-5",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-0",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-3",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-1"
+      ],
+      "canonical_fallback": false
+    },
+    {
+      "reader": "cf-market-v4-405022a1265f458994b413e1c27a6d34-scientist",
+      "required_source_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-2",
+      "actual_cross_role_use": true,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43671271112-proposer-precision-plan-2",
+        "boundforge-43671753698-proposer-precision-plan-2",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-1",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-2"
+      ],
+      "canonical_fallback": false
+    },
+    {
+      "reader": "cf-market-v4-405022a1265f458994b413e1c27a6d34-researcher",
+      "required_source_id": "cf-market-v4-405022a1265f458994b413e1c27a6d34-3",
+      "actual_cross_role_use": true,
+      "returned_source_ids": [
+        "boundforge-43670325538-proposer-failed-neighborhoods",
+        "boundforge-43670325538-verifier-baseline",
+        "boundforge-43670325538-verifier-review",
+        "boundforge-43670827227-proposer-precision-plan-0",
+        "boundforge-43670827227-proposer-precision-plan-1",
+        "boundforge-43671753698-proposer-precision-plan-1",
+        "boundforge-43675810337-literature-v2-review",
+        "boundforge-43675810337-proposer-v2-development",
+        "boundforge-43675810337-verifier-v2-guard",
+        "boundforge-c49-43679780777-experimenter",
+        "boundforge-c49-43679935507-controller",
+        "boundforge-methods-v3-validated-failures-43749410835",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-1",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-2",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-3"
+      ],
+      "canonical_fallback": false
+    }
+  ],
+  "service_calls": [
+    {
+      "service": "exa",
+      "kind": "contents",
+      "request_id": "0a8c12f684e69633da1e1d3ba645b60b",
+      "cost_dollars": {
+        "total": 0.006,
+        "contents": {
+          "text": 0.006
+        }
+      },
+      "at": "2026-12-07T08:36:29.789061+00:00"
+    },
+    {
+      "service": "exa",
+      "kind": "search",
+      "request_id": "b63f4813801e84562a6e4ce3eee48edb",
+      "query": "Official GPU cloud infrastructure capacity announcements, new regions and GPU supply constraints; explain delivery timing, configuration and availability, excluding rental price history",
+      "cost_dollars": {
+        "total": 0.007,
+        "search": {
+          "neural": 0.007
+        }
+      },
+      "at": "2026-12-07T08:36:33.553511+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "PUT",
+      "status_code": 201,
+      "at": "2026-12-07T08:36:34.067595+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-12-07T08:36:34.338892+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:34.376313+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:36.411835+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:38.448394+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:40.483943+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:41.722434+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-12-07T08:36:48.110366+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:48.150315+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:50.184172+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:52.218796+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:54.249668+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:56.282912+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:58.323606+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:58.862504+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-12-07T08:36:58.980873+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:36:59.044427+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:01.106929+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:03.221686+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:05.269734+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:07.317827+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:09.374164+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:11.407078+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:11.831421+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 202,
+      "at": "2026-12-07T08:37:14.290094+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:14.319741+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:16.354427+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "GET",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:18.386293+00:00"
+    },
+    {
+      "service": "past.dev",
+      "method": "POST",
+      "status_code": 200,
+      "at": "2026-12-07T08:37:18.806708+00:00"
+    }
+  ],
+  "plans": [
+    {
+      "selected_question": "audit_configuration_substitution",
+      "distribution": {
+        "collect_new_price_vintage": 0.055974796414375305,
+        "audit_configuration_substitution": 0.8755931854248047,
+        "test_supply_announcement_lags": 0.038470879197120667,
+        "audit_power_constraint_exposure": 0.029961150139570236
+      },
+      "used_memory_records": [
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0"
+      ],
+      "source_ids": [
+        "nvidia-supply-20261021",
+        "aws-capacity-20260826",
+        "aws-regions-20260828",
+        "lbl-queues-2026",
+        "lbl-energy-20260618",
+        "nvidia-rubin-20260105"
+      ],
+      "created_at": "2026-12-07T08:36:47.936640+00:00",
+      "numerical_execution_status": "pending_registered_data_and_test"
+    },
+    {
+      "selected_question": "audit_configuration_substitution",
+      "distribution": {
+        "collect_new_price_vintage": 0.1043444350361824,
+        "audit_configuration_substitution": 0.680411159992218,
+        "test_supply_announcement_lags": 0.1339809000492096,
+        "audit_power_constraint_exposure": 0.08126352727413177
+      },
+      "used_memory_records": [
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-0",
+        "cf-market-v4-405022a1265f458994b413e1c27a6d34-2"
+      ],
+      "source_ids": [
+        "nvidia-supply-20261021",
+        "aws-capacity-20260826",
+        "aws-regions-20260828",
+        "lbl-queues-2026",
+        "lbl-energy-20260618",
+        "nvidia-rubin-20260105"
+      ],
+      "created_at": "2026-12-07T08:37:14.161855+00:00",
+      "numerical_execution_status": "pending_registered_data_and_test"
+    }
+  ],
+  "historical_benchmark_inputs_changed": false,
+  "forecast_accuracy_result": null,
+  "actual_cross_role_reads": 4,
+  "status": "completed_source_grounded_planning",
+  "completed_at": "2026-12-07T08:37:18.807561+00:00",
+  "runtime_seconds": 49.161596516,
+  "actual_tinker_decisions": 2,
+  "decision_changed": false,
+  "cost_usd": null,
+  "limitations": [
+    "Current retrieved sources are unavailable to old historical forecast origins",
+    "Vendor plans and performance claims are attributed, not verified realized capacity",
+    "Changed planning choices do not establish improved forecasting accuracy",
+    "This uses starting model weights for a separate planning task, not evidence of trained selector transfer"
+  ]
+}
