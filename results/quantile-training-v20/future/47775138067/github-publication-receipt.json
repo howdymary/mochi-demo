@@ -1,0 +1,29 @@
+{
+  "status": "retrieved",
+  "artifact": {
+    "id": 16040465401,
+    "node_id": "MDg6QXJ0aWZhY3QxNjA0MDQ2NTQwMQ==",
+    "name": "quantile-training-v20-future-47775138067",
+    "size_in_bytes": 17436,
+    "url": "https://api.github.com/repos/howdymary/mochi-demo/actions/artifacts/16040465401",
+    "archive_download_url": "https://api.github.com/repos/howdymary/mochi-demo/actions/artifacts/16040465401/zip",
+    "expired": false,
+    "digest": "sha256:ee5898882da33b678cf7a0be36621ce46be18125ae32af0c011219adcde9920d",
+    "created_at": "2026-12-07T07:52:04Z",
+    "updated_at": "2026-12-07T07:52:04Z",
+    "expires_at": "2027-03-07T07:50:35Z",
+    "workflow_run": {
+      "id": 47775138067,
+      "repository_id": 1458090735,
+      "head_repository_id": 1458090735,
+      "head_branch": "compute-observatory",
+      "head_sha": "add95036b0ac7a9ddf4286812dd8aff4d5ee39c5"
+    }
+  },
+  "attempts": [
+    {
+      "returncode": 0,
+      "message": ""
+    }
+  ]
+}
