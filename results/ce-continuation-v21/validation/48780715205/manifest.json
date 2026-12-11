@@ -1,0 +1,22 @@
+{
+  "study_id": "ce-continuation-v21",
+  "source_sha": "5d67d7ea539ea2b236f624b26c7a4891a073b826",
+  "trigger_sha": "5d67d7ea539ea2b236f624b26c7a4891a073b826",
+  "files": [
+    {
+      "path": "live-desktop.png",
+      "bytes": 369520,
+      "sha256": "94c3bdc6a2f56165fd6d7a867626b36d7cdb566365c1dc4d664b2520d41e330d"
+    },
+    {
+      "path": "live-mobile.png",
+      "bytes": 352232,
+      "sha256": "e2a6379127c506f7781c24b3d9a997b5e8cc1c4c0d22ea9ca820c5f9c50ef0f8"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1643,
+      "sha256": "cc1b49295dfc3cd4b09c4c373c772caa1b513edf054c21337747037565ef0b28"
+    }
+  ]
+}
