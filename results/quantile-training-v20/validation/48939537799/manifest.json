@@ -1,0 +1,22 @@
+{
+  "study_id": "quantile-training-v20",
+  "source_sha": "792b034009fccb57f6073e81003bd82fc11a4704",
+  "trigger_sha": "792b034009fccb57f6073e81003bd82fc11a4704",
+  "files": [
+    {
+      "path": "live-desktop.png",
+      "bytes": 275190,
+      "sha256": "784b40f92eef2b09ed47873d46b6a0c20853b34fce8742c22b8b75eb46e246b7"
+    },
+    {
+      "path": "live-mobile.png",
+      "bytes": 276749,
+      "sha256": "556f80dc578e15bcef2b896c3a2f423777422c920acd5275fb390b83e62e58d0"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1613,
+      "sha256": "f709b8eaa693fbfeff96373ea4b2d6b0a9b4c1e8577b1360d4d737c69c5e4355"
+    }
+  ]
+}
