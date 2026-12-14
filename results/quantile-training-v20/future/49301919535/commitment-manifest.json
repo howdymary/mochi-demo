@@ -1,0 +1,12 @@
+{
+  "study_id": "quantile-training-v20-prospective",
+  "kind": "readiness_no_forecasts",
+  "execution_source_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "workflow_trigger_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "files": [
+    {
+      "name": "index.json",
+      "sha256": "d1da02ed42a083eb825bdf3de96458b03ce6c62c500f3db9f044a4715b846e17"
+    }
+  ]
+}

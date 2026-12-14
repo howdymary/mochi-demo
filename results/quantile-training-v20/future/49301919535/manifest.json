@@ -1,0 +1,32 @@
+{
+  "study_id": "quantile-training-v20",
+  "source_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "trigger_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "files": [
+    {
+      "path": "attestation-verification.json",
+      "bytes": 16996,
+      "sha256": "a05fad570b59a5fb5e4a845c22f1ef1bec5574e37b9f55e8d3557811900dabd4"
+    },
+    {
+      "path": "attestation.bundle.json",
+      "bytes": 11273,
+      "sha256": "ac4de0825fd2cdfb0c1cca0cc3f6dc423ed61a5bccd32e8ab471a0bac3a91c72"
+    },
+    {
+      "path": "commitment-manifest.json",
+      "bytes": 371,
+      "sha256": "25fcbe793cd293cee88454b0c28a963403f85a8274b74be22225c103612800cd"
+    },
+    {
+      "path": "github-publication-receipt.json",
+      "bytes": 962,
+      "sha256": "eadfe665c3464a2ae9b9ec34feab10a74f7f4aa5396627de78520c2f65ec1569"
+    },
+    {
+      "path": "index.json",
+      "bytes": 2462,
+      "sha256": "d1da02ed42a083eb825bdf3de96458b03ce6c62c500f3db9f044a4715b846e17"
+    }
+  ]
+}
