@@ -1,0 +1,32 @@
+{
+  "study_id": "ce-continuation-v21",
+  "source_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "trigger_sha": "02e001d14eb5c8af0b65e4d0c59c838282fefbd7",
+  "files": [
+    {
+      "path": "attestation-verification.json",
+      "bytes": 17330,
+      "sha256": "c83cc7cbf97c5dc1efc7b8eae00f9932d4ccdbedc02122901ad0c5a8a33859be"
+    },
+    {
+      "path": "attestation.bundle.json",
+      "bytes": 11507,
+      "sha256": "fe730f68430001b47018f909ce65fe5730994fa15493d2a82c0b9ee362543c9b"
+    },
+    {
+      "path": "commitment-manifest.json",
+      "bytes": 369,
+      "sha256": "5a521547846cfed8d2b186d1278410123b8f71180ec01e8a0a68f12d44f04849"
+    },
+    {
+      "path": "github-publication-receipt.json",
+      "bytes": 1040,
+      "sha256": "b90869da79c26a2b7cc4c5d681c583b59f7db0c2da7be2aadcb9ac0df80a3737"
+    },
+    {
+      "path": "index.json",
+      "bytes": 2951,
+      "sha256": "28e082b429508ae01841db6f2f01842b6a273bba187d09af4bfa2c4b5c5d7eb6"
+    }
+  ]
+}
