@@ -1,0 +1,31 @@
+{
+  "status": "captured",
+  "receipt": {
+    "schema_version": 4,
+    "coverage": [
+      {
+        "series_id": "hubbard-independent-a100-40",
+        "observations": 247,
+        "first_observation": "2026-01-12",
+        "last_observation": "2026-12-15",
+        "missing_calendar_days": 91,
+        "quote_freshness_verified": false
+      },
+      {
+        "series_id": "hubbard-independent-t4",
+        "observations": 247,
+        "first_observation": "2026-01-12",
+        "last_observation": "2026-12-15",
+        "missing_calendar_days": 91,
+        "quote_freshness_verified": false
+      }
+    ],
+    "snapshot_id": "18ec66e215b8e01a65db85850eeb0a593b2ca1cdb4d3008ba7e4d643c012a6c3",
+    "snapshot_bytes_sha256": "37ee541a32fb4d6ad0f22d518701b6ac795792d2836ad6242225d1824fd2395b",
+    "retrieved_at": "2026-12-16T11:42:36.284288+00:00",
+    "cutoff": "2026-12-15",
+    "target_definition_sha256": "6af3a56d1a285dc54de56173f80f8f9db86b7f6afdede034f48f0b94560ddd43",
+    "revisions": [],
+    "first_observed_vintage_preserved": true
+  }
+}
