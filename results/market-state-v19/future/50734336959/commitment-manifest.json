@@ -1,0 +1,12 @@
+{
+  "study_id": "market-state-v19-prospective",
+  "kind": "readiness_no_forecasts",
+  "execution_source_sha": "7ca5da5598954c0f5edf5c3653434b15a77296ed",
+  "workflow_trigger_sha": "7ca5da5598954c0f5edf5c3653434b15a77296ed",
+  "files": [
+    {
+      "name": "index.json",
+      "sha256": "36ff6255e250dc0b1038300849dbb7c23502e6c210af72599b843dc88c6c82b5"
+    }
+  ]
+}
