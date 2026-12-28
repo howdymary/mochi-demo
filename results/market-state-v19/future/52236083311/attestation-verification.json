@@ -1,0 +1,171 @@
+{
+  "verified": [
+    {
+      "attestation": {
+        "bundle": {
+          "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+          "verificationMaterial": {
+            "certificate": {
+              "rawBytes": "MIIHkTCCBxagAwIBAgIUauI1SHJtJSQSuzvMaN4DTd/6208wCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjI4MDYwMjU2WhcNMjYxMjI4MDYxMjU2WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyU6fBSKyk3kYyygrCaQgZb7la5LtXwu27IMUAOvpArEJ7fhT15/mlw4WrWsY10VSsx79AmpZxL9Sp5FhLQDxjqOCBjUwggYxMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB8BgNVHREBAf8EcjBwhm5odHRwczovL2dpdGh1Yi5jb20vaG93ZHltYXJ5L21vY2hpLWRlbW8vLmdpdGh1Yi93b3JrZmxvd3MvZnV0dXJlLW1hcmtldC12MTkueW1sQHJlZnMvaGVhZHMvY29tcHV0ZS1vYnNlcnZhdG9yeTA5BgorBgEEAYO/MAEBBCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMBYGCisGAQQBg78wAQIECHNjaGVkdWxlMDYGCisGAQQBg78wAQMEKDU1NDNkOGQyYjI5OTE0MTM5NGE2NTE0MGQ5YTZhMjI0MTZlYWEwNTMwOQYKKwYBBAGDvzABBAQrSXNzdWUgcmVnaXN0ZXJlZCBtYXJrZXQtc3RhdGUgZm9yZWNhc3RzIHYxOTAiBgorBgEEAYO/MAEFBBRob3dkeW1hcnkvbW9jaGktZGVtbzAsBgorBgEEAYO/MAEGBB5yZWZzL2hlYWRzL2NvbXB1dGUtb2JzZXJ2YXRvcnkwOwYKKwYBBAGDvzABCAQtDCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMH4GCisGAQQBg78wAQkEcAxuaHR0cHM6Ly9naXRodWIuY29tL2hvd2R5bWFyeS9tb2NoaS1kZW1vLy5naXRodWIvd29ya2Zsb3dzL2Z1dHVyZS1tYXJrZXQtdjE5LnltbEByZWZzL2hlYWRzL2NvbXB1dGUtb2JzZXJ2YXRvcnkwOAYKKwYBBAGDvzABCgQqDCg1NTQzZDhkMmIyOTkxNDEzOTRhNjUxNDBkOWE2YTIyNDE2ZWFhMDUzMB0GCisGAQQBg78wAQsEDwwNZ2l0aHViLWhvc3RlZDA3BgorBgEEAYO/MAEMBCkMJ2h0dHBzOi8vZ2l0aHViLmNvbS9ob3dkeW1hcnkvbW9jaGktZGVtbzA4BgorBgEEAYO/MAENBCoMKDU1NDNkOGQyYjI5OTE0MTM5NGE2NTE0MGQ5YTZhMjI0MTZlYWEwNTMwLgYKKwYBBAGDvzABDgQgDB5yZWZzL2hlYWRzL2NvbXB1dGUtb2JzZXJ2YXRvcnkwGgYKKwYBBAGDvzABDwQMDAoxNDU4MDkwNzM1MCwGCisGAQQBg78wARAEHgwcaHR0cHM6Ly9naXRodWIuY29tL2hvd2R5bWFyeTAYBgorBgEEAYO/MAERBAoMCDM1NTUwODg5MH4GCisGAQQBg78wARIEcAxuaHR0cHM6Ly9naXRodWIuY29tL2hvd2R5bWFyeS9tb2NoaS1kZW1vLy5naXRodWIvd29ya2Zsb3dzL2Z1dHVyZS1tYXJrZXQtdjE5LnltbEByZWZzL2hlYWRzL2NvbXB1dGUtb2JzZXJ2YXRvcnkwOAYKKwYBBAGDvzABEwQqDCg1NTQzZDhkMmIyOTkxNDEzOTRhNjUxNDBkOWE2YTIyNDE2ZWFhMDUzMBgGCisGAQQBg78wARQECgwIc2NoZWR1bGUwWwYKKwYBBAGDvzABFQRNDEtodHRwczovL2dpdGh1Yi5jb20vaG93ZHltYXJ5L21vY2hpLWRlbW8vYWN0aW9ucy9ydW5zLzUyMjM2MDgzMzExL2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwYAYKKwYBBAGDvzABGARSDFByZXBvOmhvd2R5bWFyeUAzNTU1MDg4OS9tb2NoaS1kZW1vQDE0NTgwOTA3MzU6cmVmOnJlZnMvaGVhZHMvY29tcHV0ZS1vYnNlcnZhdG9yeTCBigYKKwYBBAHWeQIEAgR8BHoAeAB2AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABors+rD4AAAQDAEcwRQIgDWQxk+k+uNMRbASTjS4XT/5xK4kiV3f+kH8ileRJ41ECIQCUxobuGdN4HrEbUIJ7aYR4XCoSpehg6tVUt4T2DorcPzAKBggqhkjOPQQDAwNpADBmAjEAoZK3q+0qpWnkJhHte1A8y2yhO0dOAkoZkmmczrMbCMk6WgBFuG/l7bWiripCn0iNAjEAl8SZCqLbqYHxHgc+gTlV+yT5jmBDqyyWyP35xPysqsuV+V2jZ8nNgx9hNbaRbK92"
+            },
+            "tlogEntries": [
+              {
+                "logIndex": "4610132204",
+                "logId": {
+                  "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                },
+                "kindVersion": {
+                  "kind": "dsse",
+                  "version": "0.0.1"
+                },
+                "integratedTime": "1798437776",
+                "inclusionPromise": {
+                  "signedEntryTimestamp": "MEUCIHyGxX9HHzlASJSgKnnaQm9o/F921Bq7YRzyhE8NgIcZAiEA/uiCw1V6ksjLctkT57y1dyy92h1bBDZGRElWjfI02Zg="
+                },
+                "inclusionProof": {
+                  "logIndex": "263067418",
+                  "rootHash": "hB1Sh5mXXweCDGdJ3c2IFzadaLMWmXqqgYc4QAy+g2k=",
+                  "treeSize": "263067420",
+                  "hashes": [
+                    "SqTxpLDs0KFOqQ7ne3r5onaj0mLWzInU3Pr/reBLBHE=",
+                    "dNY3XZDSBhJNZNUh1HFfwreZbmuPiQfv5jMgx7Qnlp8=",
+                    "VK+HtrZuWwPra4iDhm6xTqFgiTJEde6baSJBf5G3Tm0=",
+                    "kWy5ltYmgWXT9BlzAHmp/dZw8yH+qtv/FEW4uWYYBCc=",
+                    "ule3cBmd3C9FX+NxKto+Y0IO3bTh8jrXtX1mmjE1zac=",
+                    "9XdFDVOgodv06nxmOtlEA9ksmv+YwYr+7ISZncE9vTc=",
+                    "kxfEz0WcM38h8C/zKCE9TsgbbjCOOGTwjWXDwJS2wmo=",
+                    "FkjyVylz7uIszR2DWP2ndUDpQvPfGr5JsVxQXfHbSTM=",
+                    "U408BCqOF/YC67RhHVSTr7SJNVSPuDOtRSUAZBeoaeM=",
+                    "XS7seKwWv9ykxU2T5+friF7Tdc5oRlada9aEfXlk5C0=",
+                    "dHEyAUhXi3oJnmuxc3VpCgR3DwXJsRWWIk7xsFa1gYs=",
+                    "kECy6G/opBUkjFmlprMf5sgrK4ASFPkiTeinIvi2CvY=",
+                    "xmLTQ1g0SxLAmdLG2w8dI5T0pdwn8bkrbSCNqDzmRoc=",
+                    "p3v9+DulBOVP7dfO6dw69qNfyKdC9HTnCyvzBuYql1U=",
+                    "06E2sKMQsEiS/3Jm7l8KxR0Mxs5MDywHEhcsITQdHks=",
+                    "RvotKjF0rkKBW5hGrexeBSmXebuBgZcefR/nGtebKSo=",
+                    "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
+                  ],
+                  "checkpoint": {
+                    "envelope": "rekor.sigstore.dev - 4550998590437189948\n263067420\nhB1Sh5mXXweCDGdJ3c2IFzadaLMWmXqqgYc4QAy+g2k=\n\n\u2014 rekor.sigstore.dev wNI9ajBGAiEA1zitvD4sugHmvNehDg8Ghz3JF/KNKHdkXITwNWU84uECIQCdQGqjkZtQ6qmom9Z2L06404/Ol/T6/9Ipl6fCL+UJ1Q==\n"
+                  }
+                },
+                "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiN2YyNDUzYWEwM2ZjNjllMjE0NmI0MmJiYzZiMTllOThlZGIxNDI4ZmEyYjk0M2UwYjNlM2Y4NzlhYjMzNGVlMCJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjUyYmQxNjkzZWYwMThkZmQyOWJiMjg3NjczYWYxZGZmYTZhZWY0Y2U4M2YzMTFlMWQ2ZjE1NjYyNmQ4NGUzOWQifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRQ1NzTVR2U2tWSjJEWkRibVVONkoxRVJXa2E2bW9kZFRWSTBUZitPNW1HMlFJaEFJU3pWbW1QVGxybFYwU3dwTFBkZTdEZzJtZnFMVFIrNE8zY080L1lpVnJ1IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoclZFTkRRbmhoWjBGM1NVSkJaMGxWWVhWSk1WTklTblJLVTFGVGRYcDJUV0ZPTkVSVVpDODJNakE0ZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTVFJOUkZsM1RXcFZNbGRvWTA1TmFsbDRUV3BKTkUxRVdYaE5hbFV5VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVjVWVFptUWxOTGVXc3phMWw1ZVdkeVEyRlJaMXBpTjJ4aE5VeDBXSGQxTWpkSlRWVUtRVTkyY0VGeVJVbzNabWhVTVRVdmJXeDNORmR5VjNOWk1UQldVM040TnpsQmJYQmFlRXc1VTNBMVJtaE1VVVI0YW5GUFEwSnFWWGRuWjFsNFRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpoQ1owNVdTRkpGUWtGbU9FVmpha0ozYUcwMWIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaaFJ6a3pXa2hzZEZsWVNqVk1NakYyV1RKb2NFeFhVbXhpVnpoMlRHMWtjR1JIYURGWmFUa3pZak5LY2xwdGVIWmtNMDEyV201V01BcGtXRXBzVEZjeGFHTnRkR3hrUXpFeVRWUnJkV1ZYTVhOUlNFcHNXbTVOZG1GSFZtaGFTRTEyV1RJNWRHTklWakJhVXpGMldXNU9iR051V21oa1J6bDVDbVZVUVRWQ1oyOXlRbWRGUlVGWlR5OU5RVVZDUWtOMGIyUklVbmRqZW05MlRETlNkbUV5Vm5WTWJVWnFaRWRzZG1KdVRYVmFNbXd3WVVoV2FXUllUbXdLWTIxT2RtSnVVbXhpYmxGMVdUSTVkRTFDV1VkRGFYTkhRVkZSUW1jM09IZEJVVWxGUTBoT2FtRkhWbXRrVjNoc1RVUlpSME5wYzBkQlVWRkNaemM0ZHdwQlVVMUZTMFJWTVU1RVRtdFBSMUY1V1dwSk5VOVVSVEJOVkUwMVRrZEZNazVVUlRCTlIxRTFXVlJhYUUxcVNUQk5WRnBzV1ZkRmQwNVVUWGRQVVZsTENrdDNXVUpDUVVkRWRucEJRa0pCVVhKVFdFNTZaRmRWWjJOdFZtNWhXRTR3V2xoS2JGcERRblJaV0VweVdsaFJkR016VW1oa1IxVm5XbTA1ZVZwWFRtZ0tZek5TZWtsSVdYaFBWRUZwUW1kdmNrSm5SVVZCV1U4dlRVRkZSa0pDVW05aU0yUnJaVmN4YUdOdWEzWmlWemxxWVVkcmRGcEhWblJpZWtGelFtZHZjZ3BDWjBWRlFWbFBMMDFCUlVkQ1FqVjVXbGRhZWt3eWFHeFpWMUo2VERKT2RtSllRakZrUjFWMFlqSktlbHBZU2pKWldGSjJZMjVyZDA5M1dVdExkMWxDQ2tKQlIwUjJla0ZDUTBGUmRFUkRkRzlrU0ZKM1kzcHZka3d6VW5aaE1sWjFURzFHYW1SSGJIWmliazExV2pKc01HRklWbWxrV0U1c1kyMU9kbUp1VW13S1ltNVJkVmt5T1hSTlNEUkhRMmx6UjBGUlVVSm5OemgzUVZGclJXTkJlSFZoU0ZJd1kwaE5Oa3g1T1c1aFdGSnZaRmRKZFZreU9YUk1NbWgyWkRKU05RcGlWMFo1WlZNNWRHSXlUbTloVXpGcldsY3hka3g1Tlc1aFdGSnZaRmRKZG1ReU9YbGhNbHB6WWpOa2Vrd3lXakZrU0ZaNVdsTXhkRmxZU25KYVdGRjBDbVJxUlRWTWJteDBZa1ZDZVZwWFducE1NbWhzV1ZkU2Vrd3lUblppV0VJeFpFZFZkR0l5U25wYVdFb3lXVmhTZG1OdWEzZFBRVmxMUzNkWlFrSkJSMFFLZG5wQlFrTm5VWEZFUTJjeFRsUlJlbHBFYUd0TmJVbDVUMVJyZUU1RVJYcFBWRkpvVG1wVmVFNUVRbXRQVjBVeVdWUkplVTVFUlRKYVYwWm9UVVJWZWdwTlFqQkhRMmx6UjBGUlVVSm5OemgzUVZGelJVUjNkMDVhTW13d1lVaFdhVXhYYUhaak0xSnNXa1JCTTBKbmIzSkNaMFZGUVZsUEwwMUJSVTFDUTJ0TkNrb3lhREJrU0VKNlQyazRkbG95YkRCaFNGWnBURzFPZG1KVE9XOWlNMlJyWlZjeGFHTnVhM1ppVnpscVlVZHJkRnBIVm5SaWVrRTBRbWR2Y2tKblJVVUtRVmxQTDAxQlJVNUNRMjlOUzBSVk1VNUVUbXRQUjFGNVdXcEpOVTlVUlRCTlZFMDFUa2RGTWs1VVJUQk5SMUUxV1ZSYWFFMXFTVEJOVkZwc1dWZEZkd3BPVkUxM1RHZFpTMHQzV1VKQ1FVZEVkbnBCUWtSblVXZEVRalY1V2xkYWVrd3lhR3haVjFKNlRESk9kbUpZUWpGa1IxVjBZakpLZWxwWVNqSlpXRkoyQ21OdWEzZEhaMWxMUzNkWlFrSkJSMFIyZWtGQ1JIZFJUVVJCYjNoT1JGVTBUVVJyZDA1NlRURk5RM2RIUTJselIwRlJVVUpuTnpoM1FWSkJSVWhuZDJNS1lVaFNNR05JVFRaTWVUbHVZVmhTYjJSWFNYVlpNamwwVERKb2RtUXlValZpVjBaNVpWUkJXVUpuYjNKQ1owVkZRVmxQTDAxQlJWSkNRVzlOUTBSTk1RcE9WRlYzVDBSbk5VMUlORWREYVhOSFFWRlJRbWMzT0hkQlVrbEZZMEY0ZFdGSVVqQmpTRTAyVEhrNWJtRllVbTlrVjBsMVdUSTVkRXd5YUhaa01sSTFDbUpYUm5sbFV6bDBZakpPYjJGVE1XdGFWekYyVEhrMWJtRllVbTlrVjBsMlpESTVlV0V5V25OaU0yUjZUREphTVdSSVZubGFVekYwV1ZoS2NscFlVWFFLWkdwRk5VeHViSFJpUlVKNVdsZGFla3d5YUd4WlYxSjZUREpPZG1KWVFqRmtSMVYwWWpKS2VscFlTakpaV0ZKMlkyNXJkMDlCV1V0TGQxbENRa0ZIUkFwMmVrRkNSWGRSY1VSRFp6Rk9WRkY2V2tSb2EwMXRTWGxQVkd0NFRrUkZlazlVVW1oT2FsVjRUa1JDYTA5WFJUSlpWRWw1VGtSRk1scFhSbWhOUkZWNkNrMUNaMGREYVhOSFFWRlJRbWMzT0hkQlVsRkZRMmQzU1dNeVRtOWFWMUl4WWtkVmQxZDNXVXRMZDFsQ1FrRkhSSFo2UVVKR1VWSk9SRVYwYjJSSVVuY0tZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpoUnpreldraHNkRmxZU2pWTU1qRjJXVEpvY0V4WFVteGlWemgyV1ZkT01HRlhPWFZqZVRsNVpGYzFlZ3BNZWxWNVRXcE5NazFFWjNwTmVrVjRUREpHTUdSSFZuUmpTRko2VEhwRmQwWm5XVXRMZDFsQ1FrRkhSSFo2UVVKR1oxRkpSRUZhZDJSWFNuTmhWMDEzQ2xsQldVdExkMWxDUWtGSFJIWjZRVUpIUVZKVFJFWkNlVnBZUW5aUGJXaDJaREpTTldKWFJubGxWVUY2VGxSVk1VMUVaelJQVXpsMFlqSk9iMkZUTVdzS1dsY3hkbEZFUlRCT1ZHZDNUMVJCTTAxNlZUWmpiVlp0VDI1S2JGcHVUWFpoUjFab1draE5kbGt5T1hSalNGWXdXbE14ZGxsdVRteGpibHBvWkVjNWVRcGxWRU5DYVdkWlMwdDNXVUpDUVVoWFpWRkpSVUZuVWpoQ1NHOUJaVUZDTWtGT01EbE5SM0pIZUhoRmVWbDRhMlZJU214dVRuZExhVk5zTmpRemFubDBDaTgwWlV0amIwRjJTMlUyVDBGQlFVSnZjbk1yY2tRMFFVRkJVVVJCUldOM1VsRkpaMFJYVVhocksyc3JkVTVOVW1KQlUxUnFVelJZVkM4MWVFczBhMmtLVmpObUsydElPR2xzWlZKS05ERkZRMGxSUTFWNGIySjFSMlJPTkVoeVJXSlZTVW8zWVZsU05GaERiMU53Wldobk5uUldWWFEwVkRKRWIzSmpVSHBCU3dwQ1oyZHhhR3RxVDFCUlVVUkJkMDV3UVVSQ2JVRnFSVUZ2V2tzemNTc3djWEJYYm10S2FFaDBaVEZCT0hreWVXaFBNR1JQUVd0dldtdHRiV042Y2sxaUNrTk5helpYWjBKR2RVY3ZiRGRpVjJseWFYQkRiakJwVGtGcVJVRnNPRk5hUTNGTVluRlpTSGhJWjJNcloxUnNWaXQ1VkRWcWJVSkVjWGw1VjNsUU16VUtlRkI1YzNGemRWWXJWakpxV2podVRtZDRPV2hPWW1GU1lrczVNZ290TFMwdExVVk9SQ0JEUlZKVVNVWkpRMEZVUlMwdExTMHRDZz09In1dfX0="
+              }
+            ],
+            "timestampVerificationData": {}
+          },
+          "dsseEnvelope": {
+            "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoiY29tbWl0bWVudC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6IjdmZjVlM2Q0OTNmYzkzZDlkNzEzOWZiNjI2OGY0YjhlY2M5M2MyYzhhYzUzYjI4YTJmZWFmMDk3NWQwY2NiODUifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy9oZWFkcy9jb21wdXRlLW9ic2VydmF0b3J5IiwicmVwb3NpdG9yeSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9ob3dkeW1hcnkvbW9jaGktZGVtbyIsInBhdGgiOiIuZ2l0aHViL3dvcmtmbG93cy9mdXR1cmUtbWFya2V0LXYxOS55bWwifX0sImludGVybmFsUGFyYW1ldGVycyI6eyJnaXRodWIiOnsiZXZlbnRfbmFtZSI6InNjaGVkdWxlIiwicmVwb3NpdG9yeV9pZCI6IjE0NTgwOTA3MzUiLCJyZXBvc2l0b3J5X293bmVyX2lkIjoiMzU1NTA4ODkiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W3sidXJpIjoiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9ob3dkeW1hcnkvbW9jaGktZGVtb0ByZWZzL2hlYWRzL2NvbXB1dGUtb2JzZXJ2YXRvcnkiLCJkaWdlc3QiOnsiZ2l0Q29tbWl0IjoiNTU0M2Q4ZDJiMjk5MTQxMzk0YTY1MTQwZDlhNmEyMjQxNmVhYTA1MyJ9fV19LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2dpdGh1Yi5jb20vaG93ZHltYXJ5L21vY2hpLWRlbW8vLmdpdGh1Yi93b3JrZmxvd3MvZnV0dXJlLW1hcmtldC12MTkueW1sQHJlZnMvaGVhZHMvY29tcHV0ZS1vYnNlcnZhdG9yeSJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20vaG93ZHltYXJ5L21vY2hpLWRlbW8vYWN0aW9ucy9ydW5zLzUyMjM2MDgzMzExL2F0dGVtcHRzLzEifX19fQ==",
+            "payloadType": "application/vnd.in-toto+json",
+            "signatures": [
+              {
+                "sig": "MEYCIQCSsMTvSkVJ2DZDbmUN6J1ERWka6moddTVI0Tf+O5mG2QIhAISzVmmPTlrlV0SwpLPde7Dg2mfqLTR+4O3cO4/YiVru"
+              }
+            ]
+          }
+        },
+        "bundle_url": "",
+        "initiator": ""
+      },
+      "verificationResult": {
+        "mediaType": "application/vnd.dev.sigstore.verificationresult+json;version=0.1",
+        "signature": {
+          "certificate": {
+            "certificateIssuer": "CN=sigstore-intermediate,O=sigstore.dev",
+            "subjectAlternativeName": "https://github.com/howdymary/mochi-demo/.github/workflows/future-market-v19.yml@refs/heads/compute-observatory",
+            "issuer": "https://token.actions.githubusercontent.com",
+            "githubWorkflowTrigger": "schedule",
+            "githubWorkflowSHA": "5543d8d2b299141394a65140d9a6a22416eaa053",
+            "githubWorkflowName": "Issue registered market-state forecasts v19",
+            "githubWorkflowRepository": "howdymary/mochi-demo",
+            "githubWorkflowRef": "refs/heads/compute-observatory",
+            "buildSignerURI": "https://github.com/howdymary/mochi-demo/.github/workflows/future-market-v19.yml@refs/heads/compute-observatory",
+            "buildSignerDigest": "5543d8d2b299141394a65140d9a6a22416eaa053",
+            "runnerEnvironment": "github-hosted",
+            "sourceRepositoryURI": "https://github.com/howdymary/mochi-demo",
+            "sourceRepositoryDigest": "5543d8d2b299141394a65140d9a6a22416eaa053",
+            "sourceRepositoryRef": "refs/heads/compute-observatory",
+            "sourceRepositoryIdentifier": "1458090735",
+            "sourceRepositoryOwnerURI": "https://github.com/howdymary",
+            "sourceRepositoryOwnerIdentifier": "35550889",
+            "buildConfigURI": "https://github.com/howdymary/mochi-demo/.github/workflows/future-market-v19.yml@refs/heads/compute-observatory",
+            "buildConfigDigest": "5543d8d2b299141394a65140d9a6a22416eaa053",
+            "buildTrigger": "schedule",
+            "runInvocationURI": "https://github.com/howdymary/mochi-demo/actions/runs/52236083311/attempts/1",
+            "sourceRepositoryVisibilityAtSigning": "public"
+          }
+        },
+        "verifiedTimestamps": [
+          {
+            "type": "Tlog",
+            "uri": "https://rekor.sigstore.dev",
+            "timestamp": "2026-12-28T06:02:56Z"
+          }
+        ],
+        "verifiedIdentity": {
+          "subjectAlternativeName": {
+            "subjectAlternativeName": "",
+            "regexp": "^https://github\\.com/howdymary/mochi-demo/\\.github/workflows/future-market-v19\\.yml(@(refs/.*|[0-9a-fA-F]+))?$"
+          },
+          "issuer": {
+            "issuer": "",
+            "regexp": ".*"
+          }
+        },
+        "statement": {
+          "_type": "https://in-toto.io/Statement/v1",
+          "subject": [
+            {
+              "name": "commitment-manifest.json",
+              "digest": {
+                "sha256": "7ff5e3d493fc93d9d7139fb6268f4b8ecc93c2c8ac53b28a2feaf0975d0ccb85"
+              }
+            }
+          ],
+          "predicateType": "https://slsa.dev/provenance/v1",
+          "predicate": {
+            "buildDefinition": {
+              "buildType": "https://actions.github.io/buildtypes/workflow/v1",
+              "externalParameters": {
+                "workflow": {
+                  "path": ".github/workflows/future-market-v19.yml",
+                  "ref": "refs/heads/compute-observatory",
+                  "repository": "https://github.com/howdymary/mochi-demo"
+                }
+              },
+              "internalParameters": {
+                "github": {
+                  "event_name": "schedule",
+                  "repository_id": "1458090735",
+                  "repository_owner_id": "35550889",
+                  "runner_environment": "github-hosted"
+                }
+              },
+              "resolvedDependencies": [
+                {
+                  "digest": {
+                    "gitCommit": "5543d8d2b299141394a65140d9a6a22416eaa053"
+                  },
+                  "uri": "git+https://github.com/howdymary/mochi-demo@refs/heads/compute-observatory"
+                }
+              ]
+            },
+            "runDetails": {
+              "builder": {
+                "id": "https://github.com/howdymary/mochi-demo/.github/workflows/future-market-v19.yml@refs/heads/compute-observatory"
+              },
+              "metadata": {
+                "invocationId": "https://github.com/howdymary/mochi-demo/actions/runs/52236083311/attempts/1"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "publication_timestamps": [
+    "2026-12-28T06:02:56+00:00"
+  ],
+  "forecast_receipts": {},
+  "kind": "readiness_no_forecasts"
+}
