@@ -1,0 +1,12 @@
+{
+  "study_id": "market-state-v19",
+  "source_sha": "9d4badfa94444db76e81c85329792b1964c5a18c",
+  "trigger_sha": "9d4badfa94444db76e81c85329792b1964c5a18c",
+  "files": [
+    {
+      "path": "capture.json",
+      "bytes": 222139,
+      "sha256": "b30e9b215c63049c0d27758ef263f72656252655906df4dfa63aa0dab8ef9a4f"
+    }
+  ]
+}
